@@ -1,0 +1,16 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+__MACOSX/
+.env
+.env.*
+*.zip
+# Keep datasets, image metadata, and experiment results out of public repositories.
+images/
+*.csv
+SHA256SUMS
+embeddings_kt0_vit_b32.npy
+metadata_kt0.parquet
