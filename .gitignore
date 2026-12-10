@@ -12,5 +12,4 @@ __MACOSX/
 images/
 *.csv
 SHA256SUMS
-embeddings_kt0_vit_b32.npy
 metadata_kt0.parquet
